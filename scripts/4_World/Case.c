@@ -1,0 +1,1 @@
+class GW_StorageCase_ColorBase: Inventory_Base {};
