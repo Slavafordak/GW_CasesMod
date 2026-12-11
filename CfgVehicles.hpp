@@ -1,8 +1,8 @@
 class CfgVehicles
 {
-	class SeaChest;
+	class Inventory_Base;
 
-	class GW_StorageCase_ColorBase : SeaChest
+	class GW_StorageCase_ColorBase : Inventory_Base
 	{
 		scope = 0;
 		weight = 5;
@@ -15,7 +15,7 @@ class CfgVehicles
 	class GW_StorageCaseAmmo : GW_StorageCase_ColorBase
 	{
 		scope = 2;
-		displayName = "$Ammo_Storage_Case";
+		displayName = "$STR_Ammo_Storage_Case";
 		itemsCargoSize[]={9,5};
 		hiddenSelectionsTextures[] = {"CaseMods\case\data\MaterialCaseAmmo_CO.paa"};
 		hiddenSelectionsMaterials[] = {"CaseMods\case\data\MaterialCaseAmmo.rvmat"};
@@ -38,7 +38,7 @@ class CfgVehicles
 	class GW_StorageCase_Medic : GW_StorageCase_ColorBase
 	{
 		scope = 2;
-		displayName = "$Medic_Storage_Case";
+		displayName = "$STR_Medic_Storage_Case";
 		itemsCargoSize[]={9,5};
 		hiddenSelectionsTextures[] = {"CaseMods\case\data\MaterialCaseMedical_CO.paa"};
 		hiddenSelectionsMaterials[] = {"CaseMods\case\data\MaterialCaseMedical.rvmat"};
@@ -62,7 +62,7 @@ class CfgVehicles
 	class GW_StorageCase_Xim : GW_StorageCase_ColorBase
 	{
 		scope = 2;
-		displayName = "$Xim_Storage_Case";
+		displayName = "$STR_Xim_Storage_Case";
 		itemsCargoSize[]={9,5};
 		hiddenSelectionsTextures[] = {"CaseMods\case\data\MaterialCaseXim_CO.paa"};
 		hiddenSelectionsMaterials[] = {"CaseMods\case\data\MaterialCaseXim.rvmat"};

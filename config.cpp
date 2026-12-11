@@ -1,18 +1,18 @@
 class CfgPatches
 {
-	class GW_case
+	class CaseMods
 	{
 		units[] = {};
 		weapons[] = {};
 		requiredVersion = 0.1;
-		requiredAddons[] = {"DZ_Data", "DZ_Gear_Containers"};
+		requiredAddons[] = {"DZ_Data", "DZ_Gear_Containers","DZ_Scripts"};
 	};
 };
 class CfgMods
 {
-	class GW_case
+	class CaseMods
 	{
-		name = "gw_case";
+		name = "CaseMods";
 		type = "mod";
 		author = "Vyacheslaviy";
 		version = 1;
@@ -27,7 +27,7 @@ class CfgMods
 				value="";
 				files[]=
 				{
-					"CaseMods\scripts\4_World"
+					"CaseMods/scripts/4_World"
 				};
 			};
 		};
