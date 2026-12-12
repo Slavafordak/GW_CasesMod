@@ -1,6 +1,6 @@
 class CfgPatches
 {
-	class CaseMods
+	class GW_CasesMod
 	{
 		units[] = {};
 		weapons[] = {};
@@ -10,9 +10,9 @@ class CfgPatches
 };
 class CfgMods
 {
-	class CaseMods
+	class GW_CasesMod
 	{
-		name = "CaseMods";
+		name = "GW_CasesMod";
 		type = "mod";
 		author = "Vyacheslaviy";
 		version = 1;
@@ -27,7 +27,7 @@ class CfgMods
 				value="";
 				files[]=
 				{
-					"CaseMods/scripts/4_World"
+					"GW/GW_CasesMod/scripts/4_World"
 				};
 			};
 		};
