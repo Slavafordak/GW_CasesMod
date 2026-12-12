@@ -9,13 +9,15 @@ class CfgVehicles
 		displayName = "Storage Case";
 		descriptionShort = "A case for storing player items.";
 		hiddenSelections[] = {"camoground"};
-		model = "\GW\GW_CasesMod\case\caseTest.p3d";
+		model = "\GW\GW_CasesMod\case\case.p3d";
 		itemSize[] = {4, 3};	
 		soundImpactType="plastic";
+		rotationFlags=4;
 		allowOwnedCargoManipulation = 1;
 		randomQuantity=4;
 		repairableWithKits[]={8};
 		repairCosts[]={25};
+		absorbency=0;
 		class AnimEvents
 		{
 			class SoundWeapon
