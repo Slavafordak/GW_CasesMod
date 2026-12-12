@@ -12,7 +12,6 @@ class CfgVehicles
 		model = "\GW\GW_CasesMod\case\case.p3d";
 		itemSize[] = {4, 3};	
 		soundImpactType="plastic";
-		rotationFlags=16;
 		allowOwnedCargoManipulation = 1;
 		randomQuantity=2;
 		repairableWithKits[]={8};
