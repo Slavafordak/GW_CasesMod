@@ -14,8 +14,6 @@ class CfgVehicles
 		soundImpactType="plastic";
 		allowOwnedCargoManipulation = 1;
 		randomQuantity=2;
-		repairableWithKits[]={8};
-		repairCosts[]={25};
 		absorbency=0;
 		class AnimEvents
 		{
