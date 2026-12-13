@@ -1,6 +1,6 @@
 # gw_case
-Mod for case with retexture  
+Mod for case with retexture    
 classname:  
 GW_StorageCaseAmmo
-GW_StorageCase_Medic
-GW_StorageCase_Xim
+GW_StorageCase_Medic  
+GW_StorageCase_Xim  
