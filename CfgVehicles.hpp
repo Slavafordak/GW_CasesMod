@@ -31,6 +31,15 @@ class CfgVehicles
 				};
 			};
 		};
+		class AnimationSources
+		{
+			class Open
+			{
+				source = "user";
+				initPhase = 0;
+				animPeriod = 1;
+			};
+		};
 	};
 		
 
